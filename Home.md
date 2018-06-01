@@ -1,3 +1,15 @@
+# Introduction
+houdini-pbrt-v3 is a [pbrt-v3](https://github.com/mmp/pbrt-v3) scene exporter for [SideFX's Houdini](https://www.sidefx.com). The goal is to support pbrt's feature-set using standing Houdini workflows. Additionally the implementation should be easily extensible to support experimental branches of pbrt.
+
+# Requirements
+* Houdini 16.5 _(other versions may also work)_
+* pbrt-v3 _tested against master branch_
+
+
+# Installation
+The easiest way to install houdini-pbrt-v3 is to unzip (or git clone) into your $HOME/houdini16.5 directory.
+Please see [Install-Options](install-options) for more details.
+
 # TODOs
 * Finish AreaLightSources
 * Shapes
