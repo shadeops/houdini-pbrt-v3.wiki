@@ -25,7 +25,8 @@
 | Heightfield | heightfield | *technically Houdini uses Volumes for heightfields but these are auto-detected* |
 | Tetrahedron | trianglemesh | Tesselated to Polys |
 | VDB | *not supported* | Recommend: Convert to Houdini Volumes |
-| Packed Prims | *not supported* |
+| Packed Prims | *not supported* | |
+
 Overriding of Material parameters is supported through [Houdini's Material Overrides](http://www.sidefx.com/docs/houdini/shade/overrides.html#overriding-material-parameters-on-primitives). This can easily be done via a Material SOP.
 
 Houdini supports arbitrary attributes on the primitives, points and vertices. The exporter will **not** export all of these attributes to pbrt parms, only the ones that are supported by pbrt are currently exported.
