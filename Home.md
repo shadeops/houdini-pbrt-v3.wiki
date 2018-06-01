@@ -8,7 +8,7 @@ houdini-pbrt-v3 is a [pbrt-v3](https://github.com/mmp/pbrt-v3) scene exporter fo
 
 # Installation
 The easiest way to install houdini-pbrt-v3 is to unzip (or git clone) into your $HOME/houdini16.5 directory.
-Please see [Install-Options](install-options) for more details.
+Please see [Install-Options](Installation) for more details.
 
 # TODOs
 * Finish AreaLightSources
