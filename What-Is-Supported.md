@@ -17,7 +17,7 @@
 | PolySoup | trianglemesh | Polys with more than 3 points are tesselated |
 | Mesh | trianglemesh | Tesselated to Polys |
 | NURBSMesh | nurbs | |
-| NURBCurve | curve | Order and basis restrictions apply, no auto-conversion done |
+| NURBCurve | *not supported* | Support for this coming. |
 | BezierCurve | curve | Order and basis restrictions apply, no auto-conversion done |
 | BezierMesh | trianglemesh | Tesselated to Polys |
 | MetaBall | trianglemesh | Tesselated to Polys with lod set to 1, if other settings are required, pre-convert MetaBalls |
@@ -31,6 +31,7 @@ Overriding of Material parameters is supported through [Houdini's Material Overr
 
 Houdini supports arbitrary attributes on the primitives, points and vertices. The exporter will **not** export all of these attributes to pbrt parms, only the ones that are supported by pbrt are currently exported.
 ## Lights
+The two default Houdini lights, Light and Environment Light, will automatically be converted to the appropriate pbrt light type at export. If direct control of the parameter values (or light type) is required then you can add the light_node property. This will allow you to hook up a pbrt light VOP and to the light. The light's transforms will still be wrangled but the parameters on the light will be ignored.
 ## Materials and Textures
 ## Instancing
 
