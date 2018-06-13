@@ -1,13 +1,14 @@
 # General
 The goal is to support everything pbrt has to offer in a somewhat extensible way so if a developer wants to add functionality they can do so in a easily with little to no modifications to the exporter it self.
 
-With the exception of Shapes, Mediums and Transforms, everything has a node based interface through Houdini VOP nodes. A base set of parameters can be found on the PBRT ROP which covers most of the scene wide options. If additional functionality is required that is not exposed then the corresponding VOP node can be plugged into. In these cases the ROPs values will be disabled and the VOP node's values will be used instead. This makes it easy to add new Integrators, Samplers, etc without having to modify the ROP and Python scripts.
+With the exception of Shapes, Mediums and Transforms, everything has a node based interface through Houdini VOP nodes. 
 
 # Scene Wide Options
-## Cameras
-## Samplers
-## Integrators
-## Filters & Film
+
+A base set of parameters can be found on the PBRT ROP which covers most of the scene wide options. If additional functionality is required that is not exposed then the corresponding VOP node can be plugged into. In these cases the ROPs values will be disabled and the VOP node's values will be used instead. This makes it easy to add new Integrators, Samplers, etc without having to modify the ROP and Python scripts.
+
+[[/imgs/pbrt_rop.png|PBRT ROP]]
+
 
 # The Scene
 ## Shapes
