@@ -41,7 +41,9 @@ The two default Houdini lights, Light and Environment Light, will automatically 
 ### Fast Point Instancing
 Houdini fast point instancing is supported with caveats. Fast point instancing uses PBRT's ObjectInstance API to share geometry. This is fast but does not support different materials between instances. See [Exercise B.2](http://www.pbr-book.org/3ed-2018/Scene_Description_Interface/Exercises.html) in the book.
 ### Full Point Instancing
-This does not use instancing with PBRT, instead its a pbrt scene file generation time a way to create many objects based off of point representations. This allows for the creation of many objects without needing lots of Object nodes in Houdini. Not at this time the instancepoint() expression does not work on the various PBRT Materials or Textures. I
+This does not use instancing with PBRT, instead its a pbrt scene file generation time a way to create many objects based off of point representations. This allows for the creation of many objects without needing lots of Object nodes in Houdini. Not at this time the instancepoint() expression does not work on the various PBRT Materials or Textures.
+
+It is recommended that if you are full point "instancing" a lot of large geometry to use the `#include filename.pbrt` functionality but adding a `pbrt_include` PBRT Render Property. This saves time on having to generate the same chunk of geometry for every instanced object.
 ### Further Details
 [SideFX Documentation on Instancing](https://www.sidefx.com/docs/houdini/nodes/obj/instance.html)
 
